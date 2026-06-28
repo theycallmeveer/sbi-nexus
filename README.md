@@ -161,5 +161,5 @@ sbi-nexus/
 
 ## Team
 
-**Ishank Chauhan** | B.Tech CSE | BML Munjal University, Gurugram  
+**Ishank (Veer) Chauhan** | B.Tech CSE | BML Munjal University, Gurugram  
 Solo submission · SBI Hackathon @ Global Fintech Fest 2026
